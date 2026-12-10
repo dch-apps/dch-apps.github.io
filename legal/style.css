@@ -1,0 +1,36 @@
+/* Pages légales de CatCase : lisibles avant tout, aux couleurs de l'app. */
+:root {
+  --night: #0b0610;
+  --plum: #1c0b22;
+  --text: #f4e9f1;
+  --muted: #cdb8d6;
+  --pink: #ff4fa0;
+  --pink-soft: #ff8cc6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--plum), var(--night)) fixed;
+  color: var(--text);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+.brand { color: var(--pink-soft); font-weight: 900; letter-spacing: 6px; font-size: 14px; margin: 0 0 8px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+.updated { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
+h2 { font-size: 19px; margin: 32px 0 8px; color: #fff; }
+p, li { color: var(--text); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--pink-soft); }
+em { color: var(--muted); }
+.summary {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 4px 20px 12px;
+}
+.summary h2 { margin-top: 16px; }
+/* Ce qu'il reste à compléter avant publication : bien visible exprès. */
+.todo { background: #ffd43b; color: #2a1a00; padding: 0 4px; border-radius: 4px; font-weight: 600; }
+.links { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.12); }
