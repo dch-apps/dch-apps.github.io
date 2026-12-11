@@ -15,7 +15,7 @@ body {
   font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
-.brand { color: var(--pink-soft); font-weight: 900; letter-spacing: 6px; font-size: 14px; margin: 0 0 8px; }
+.brand { color: var(--pink-soft); font-weight: 900; letter-spacing: 0.5px; font-size: 20px; margin: 0 0 8px; }
 h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
 .updated { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
 h2 { font-size: 19px; margin: 32px 0 8px; color: #fff; }
