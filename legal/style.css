@@ -34,3 +34,4 @@ em { color: var(--muted); }
 /* Ce qu'il reste à compléter avant publication : bien visible exprès. */
 .todo { background: #ffd43b; color: #2a1a00; padding: 0 4px; border-radius: 4px; font-weight: 600; }
 .links { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+.small { font-size: 13px; color: var(--muted); }
